@@ -42,3 +42,7 @@ operator desa dan aplikasi mobile untuk warga, dengan satu backend yang sama.
 ## Teknologi
 
 Laravel, Flutter, Flask, EasyOCR, OpenCV, MySQL, Google Gemini API.
+
+Pada sistem ini, diagram use case digunakan untuk menggambarkan kebutuhan fungsional dari sudut pandang pengguna, yaitu operator desa dan warga, yang mengakses sistem melalui antarmuka berbeda. Operator desa menggunakan website yang dibangun dengan Laravel, sedangkan warga menggunakan aplikasi mobile yang dibangun dengan Flutter. Kedua antarmuka terhubung ke satu backend yang sama melalui REST API yang diamankan dengan Laravel Sanctum, dengan pembagian peran operator dan warga. Dengan demikian, aktor dan fungsi pada diagram use case dapat langsung dipetakan ke fitur yang tersedia pada masing-masing antarmuka.
+
+Pemodelan sistem dilakukan berdasarkan arsitektur aplikasi yang terdiri atas empat komponen. Pertama, website Laravel yang digunakan operator desa untuk mengelola sumber bantuan, data warga, penerima bantuan, muzakki, penyaluran, riwayat, dan laporan. Kedua, REST API Laravel dengan Sanctum yang menghubungkan website dan aplikasi mobile. Ketiga, aplikasi mobile Flutter yang digunakan warga untuk melihat informasi dan status bantuan, melihat riwayat, mengisi data diri, serta bertanya kepada Asisten AI yang memanfaatkan Google Gemini. Keempat, layanan OCR KTP berbasis Flask yang menggunakan EasyOCR dan OpenCV untuk membaca foto KTP sehingga data diri warga terisi otomatis. Basis data yang digunakan adalah MySQL.
